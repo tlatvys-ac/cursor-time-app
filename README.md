@@ -12,7 +12,7 @@ Built to the shared download-site rules (reference:
 ## Images
 
 - `logo.svg` / `favicon.svg`: the panel's own logo (a rubberhose-style
-  clock face, grinning, whose cursor minute hand is its nose), from
+  clock face, winking and grinning, whose cursor minute hand is its nose), from
   `CursorTime/ae-extension/client/logo.svg`. The
   PNG icons are Chrome renders of it.
 - Everything else is rendered from the REAL panel and library art (the
